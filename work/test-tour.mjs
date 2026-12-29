@@ -1,6 +1,6 @@
-import * as THREE from '../outputs/site/source/vendor/three.module.js';
+import * as THREE from '../source/vendor/three.module.js';
 import {readFileSync} from 'node:fs';
-const source=readFileSync('outputs/site/source/tour-scene.js','utf8')
+const source=readFileSync(new URL('../source/tour-scene.js', import.meta.url),'utf8')
   .replace(/^import[^\n]+\n/,'').split('function initScene()')[0];
 const gradient={addColorStop(){}};
 const ctx={
