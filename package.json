@@ -1,0 +1,12 @@
+{
+  "name": "md-aquatic-international",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild source/tour-scene.js --bundle --minify --outfile=assets/tour.js && esbuild source/ambient.js --bundle --minify --outfile=assets/ambient.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

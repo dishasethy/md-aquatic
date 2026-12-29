@@ -1,0 +1,13 @@
+body{background:radial-gradient(ellipse at 75% 5%,#175d69 0%,#0a3746 38%,#041d29 72%,#031722 100%) fixed}
+#marine-atmosphere{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.tour,.section,.service-band,footer{position:relative;z-index:1}
+.tour,.tour-stage{background:transparent}
+.tour-backdrop{z-index:0}
+.section{background:rgba(4,25,35,.64)}
+.process,.contact{background:rgba(8,39,51,.84)}
+.card{background:#092632}
+.tour-copy h1{font-size:clamp(46px,5.4vw,88px)}
+.section h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.055em}
+.section .eyebrow,.tour-copy .eyebrow{font-size:11px;line-height:1.4;letter-spacing:.16em}
+.tour-meter{font-variant-numeric:tabular-nums}
+@media(max-width:600px){.tour-copy h1{font-size:clamp(37px,10vw,55px)}.section .eyebrow,.tour-copy .eyebrow{font-size:10px}}

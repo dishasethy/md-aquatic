@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260">
+ <defs>
+  <filter id="soft" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="1.5"/></filter>
+  <g id="net" fill="none" stroke-linecap="round">
+   <path d="M-120 32 Q-60 2 0 32 T120 32 T240 32 T360 32 T480 32 T600 32"/>
+   <path d="M-120 98 Q-60 68 0 98 T120 98 T240 98 T360 98 T480 98 T600 98"/>
+   <path d="M-120 162 Q-60 132 0 162 T120 162 T240 162 T360 162 T480 162 T600 162"/>
+   <path d="M-120 228 Q-60 198 0 228 T120 228 T240 228 T360 228 T480 228 T600 228"/>
+   <path d="M-60 -33 Q-30 0 0 32 T60 97 T120 162 T180 228 T240 292"/>
+   <path d="M60 -33 Q90 0 120 32 T180 97 T240 162 T300 228 T360 292"/>
+   <path d="M180 -33 Q210 0 240 32 T300 97 T360 162 T420 228 T480 292"/>
+   <path d="M300 -33 Q330 0 360 32 T420 97 T480 162 T540 228"/>
+   <path d="M420 -33 Q450 0 480 32 T540 97"/>
+   <path d="M60 -33 Q30 0 0 32 T-60 97 M180 -33 Q150 0 120 32 T60 97 T0 162 T-60 228 M300 -33 Q270 0 240 32 T180 97 T120 162 T60 228 T0 292 M420 -33 Q390 0 360 32 T300 97 T240 162 T180 228 T120 292 M540 -33 Q510 0 480 32 T420 97 T360 162 T300 228 T240 292 M480 162 Q450 195 420 228 T360 292 M540 162 Q510 195 480 228 T420 292"/>
+  </g>
+ </defs>
+ <use href="#net" stroke="#77f6df" stroke-width="5" opacity=".6" filter="url(#soft)"/>
+ <use href="#net" stroke="#b1ffe9" stroke-width="1.1" opacity=".7"/>
+</svg>

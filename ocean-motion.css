@@ -1,0 +1,22 @@
+.caustics,.water-ripples,#bubbles,.surface-waves{position:absolute;pointer-events:none}
+.rays{animation:light-breathe 8s ease-in-out infinite alternate;background-size:120% 120%}
+@keyframes light-breathe{from{opacity:.35;background-position:48% 0}to{opacity:.7;background-position:56% 5%}}
+.hero .primary{position:relative;overflow:hidden;isolation:isolate}
+.hero .primary:after{content:"";position:absolute;inset:-60% auto -60% -45%;width:25%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-22deg);animation:button-glint 5.5s ease-in-out infinite;pointer-events:none}
+@keyframes button-glint{0%,65%{left:-45%;opacity:0}70%{opacity:1}90%,100%{left:140%;opacity:0}}
+.hero.is-paused .rays,.hero.is-paused .primary:after{animation-play-state:paused}
+.caustics{inset:-12% -18% 28%;z-index:0;background:url('assets/caustics.svg') repeat;background-size:480px 260px;opacity:.19;mix-blend-mode:screen;mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.7) 32%,transparent 90%);animation:caustic-drift 13s ease-in-out infinite alternate}
+@keyframes caustic-drift{0%{transform:translate3d(-2%,0,0) scale(1.08) skewX(-3deg);opacity:.16}50%{opacity:.23}100%{transform:translate3d(3%,5%,0) scale(1.17) skewX(3deg);opacity:.17}}
+#bubbles{inset:0;z-index:1;overflow:hidden}
+.bubble{position:absolute;bottom:-32px;width:var(--size);height:var(--size);border:1px solid rgba(182,255,237,.4);border-radius:50%;background:radial-gradient(circle at 29% 23%,rgba(235,255,247,.8) 0%,rgba(164,255,235,.25) 13%,transparent 36%,transparent 65%,rgba(111,235,221,.2) 90%,transparent 100%);box-shadow:inset -1px -1px 2px rgba(121,244,230,.25);opacity:0;animation:bubble-rise var(--duration) linear var(--delay) infinite}
+@keyframes bubble-rise{0%{transform:translate3d(0,0,0) scale(.7);opacity:0}8%{opacity:var(--alpha)}40%{transform:translate3d(var(--sway),-38vh,0) scale(.9)}75%{transform:translate3d(calc(var(--sway) * -.6),-77vh,0)}94%{opacity:var(--alpha)}100%{transform:translate3d(var(--sway),-115vh,0) scale(1.18);opacity:0}}
+.water-ripples{z-index:0;right:6%;top:25%;width:36%;height:45%;transform:rotate(-13deg)}
+.water-ripples i{position:absolute;inset:0;border:1px solid rgba(151,255,225,.26);border-radius:50%;transform:scale(.5);opacity:0;animation:ripple-expand 6s ease-out infinite}
+.water-ripples i:nth-child(2){animation-delay:-2s}.water-ripples i:nth-child(3){animation-delay:-4s}
+@keyframes ripple-expand{0%{transform:scale(.46);opacity:0}15%{opacity:.38}100%{transform:scale(1.23);opacity:0}}
+.surface-waves{z-index:1;bottom:0;left:0;width:100%;height:clamp(55px,10vw,145px);overflow:visible;opacity:.85}
+.wave-back{fill:rgba(27,118,127,.19);stroke:rgba(107,224,208,.27);stroke-width:1}
+.wave-front{fill:#041923;stroke:rgba(99,203,194,.2);stroke-width:1}
+.hero.is-paused .caustics,.hero.is-paused .bubble,.hero.is-paused .water-ripples i{animation-play-state:paused}
+@media(max-width:600px){.water-ripples{right:8%;top:52%;width:76%;height:26%}.caustics{inset:-10% -35% 34%;background-size:330px 180px}.surface-waves{height:65px}.bubble:nth-child(n+20){display:none}}
+@media(prefers-reduced-motion:reduce){.caustics,.bubble,.water-ripples i,.rays,.hero .primary:after{animation:none!important}.bubble,.water-ripples{display:none}}

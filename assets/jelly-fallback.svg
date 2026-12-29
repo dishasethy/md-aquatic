@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+ <defs>
+  <radialGradient id="bell" cx=".4" cy=".22" r=".8"><stop stop-color="#c4fff0" stop-opacity=".72"/><stop offset=".32" stop-color="#54c7c9" stop-opacity=".22"/><stop offset=".8" stop-color="#1e8d9b" stop-opacity=".22"/><stop offset="1" stop-color="#a4ffe4" stop-opacity=".9"/></radialGradient>
+  <linearGradient id="tail" x2="0" y2="1"><stop stop-color="#a9ffe6" stop-opacity=".85"/><stop offset="1" stop-color="#61ded1" stop-opacity="0"/></linearGradient>
+  <path id="rib" d="M300 75 Q170 100 94 280"/>
+  <path id="strand" d="M245 273 C215 340 290 371 253 434 S230 540 264 625"/>
+ </defs>
+ <g fill="none" stroke="url(#tail)" stroke-width="2">
+  <use href="#strand" transform="translate(-100 0)"/><use href="#strand" transform="translate(-80 0)"/><use href="#strand" transform="translate(-60 0)"/><use href="#strand" transform="translate(-40 0)"/><use href="#strand" transform="translate(-20 0)"/><use href="#strand"/><use href="#strand" transform="translate(20 0)"/><use href="#strand" transform="translate(40 0)"/><use href="#strand" transform="translate(60 0)"/><use href="#strand" transform="translate(80 0)"/><use href="#strand" transform="translate(100 0)"/>
+ </g>
+ <path d="M70 280 Q87 91 300 75 Q513 91 530 280 Q490 312 450 293 Q410 318 370 298 Q335 320 300 299 Q265 320 230 298 Q190 318 150 293 Q110 312 70 280Z" fill="url(#bell)" stroke="#a1ffe4" stroke-opacity=".8" stroke-width="2"/>
+ <g fill="none" stroke="#9cffe2" stroke-opacity=".5" stroke-width="1.4">
+  <use href="#rib"/><use href="#rib" transform="translate(45 0)"/><use href="#rib" transform="translate(90 0)"/><use href="#rib" transform="translate(135 0)"/><use href="#rib" transform="translate(180 0)"/><use href="#rib" transform="translate(225 0)"/><use href="#rib" transform="translate(270 0)"/>
+ </g>
+</svg>
